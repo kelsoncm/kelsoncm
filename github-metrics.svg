@@ -25,7 +25,7 @@
   <circle cx="20" cy="100" r="3" class="dot"/><text x="30" y="104" class="txt">Followed by 13 users</text>
   <circle cx="248" cy="100" r="3" class="dot"/><text x="258" y="104" class="txt">Member of 27 organizations</text>
   <text x="16" y="134" class="title">Contributions by year</text>
-  <text x="464" y="134" class="txt" text-anchor="end">7 728 commits</text>
+  <text x="464" y="134" class="txt" text-anchor="end">7 768 commits</text>
   <rect x="20.48" y="228.50" width="20.91" height="1.50" rx="2" class="bar"><title>2012: 1</title></rect>
   <text x="30.93" y="225.50" class="val">1</text>
   <text x="30.93" y="242.00" class="yr">12</text>
@@ -38,70 +38,70 @@
   <rect x="110.08" y="230.00" width="20.91" height="0.00" rx="2" class="bar"><title>2015: 0</title></rect>
   <text x="120.53" y="227.00" class="val"></text>
   <text x="120.53" y="242.00" class="yr">15</text>
-  <rect x="139.95" y="221.40" width="20.91" height="8.60" rx="2" class="bar"><title>2016: 116</title></rect>
-  <text x="150.40" y="218.40" class="val">116</text>
+  <rect x="139.95" y="221.43" width="20.91" height="8.57" rx="2" class="bar"><title>2016: 116</title></rect>
+  <text x="150.40" y="218.43" class="val">116</text>
   <text x="150.40" y="242.00" class="yr">16</text>
-  <rect x="169.81" y="226.61" width="20.91" height="3.39" rx="2" class="bar"><title>2017: 18</title></rect>
-  <text x="180.27" y="223.61" class="val">18</text>
+  <rect x="169.81" y="226.62" width="20.91" height="3.38" rx="2" class="bar"><title>2017: 18</title></rect>
+  <text x="180.27" y="223.62" class="val">18</text>
   <text x="180.27" y="242.00" class="yr">17</text>
-  <rect x="199.68" y="220.65" width="20.91" height="9.35" rx="2" class="bar"><title>2018: 137</title></rect>
-  <text x="210.13" y="217.65" class="val">137</text>
+  <rect x="199.68" y="220.69" width="20.91" height="9.31" rx="2" class="bar"><title>2018: 137</title></rect>
+  <text x="210.13" y="217.69" class="val">137</text>
   <text x="210.13" y="242.00" class="yr">18</text>
-  <rect x="229.55" y="217.99" width="20.91" height="12.01" rx="2" class="bar"><title>2019: 226</title></rect>
-  <text x="240.00" y="214.99" class="val">226</text>
+  <rect x="229.55" y="218.04" width="20.91" height="11.96" rx="2" class="bar"><title>2019: 226</title></rect>
+  <text x="240.00" y="215.04" class="val">226</text>
   <text x="240.00" y="242.00" class="yr">19</text>
-  <rect x="259.41" y="218.13" width="20.91" height="11.87" rx="2" class="bar"><title>2020: 221</title></rect>
-  <text x="269.87" y="215.13" class="val">221</text>
+  <rect x="259.41" y="218.17" width="20.91" height="11.83" rx="2" class="bar"><title>2020: 221</title></rect>
+  <text x="269.87" y="215.17" class="val">221</text>
   <text x="269.87" y="242.00" class="yr">20</text>
-  <rect x="289.28" y="225.70" width="20.91" height="4.30" rx="2" class="bar"><title>2021: 29</title></rect>
-  <text x="299.73" y="222.70" class="val">29</text>
+  <rect x="289.28" y="225.72" width="20.91" height="4.28" rx="2" class="bar"><title>2021: 29</title></rect>
+  <text x="299.73" y="222.72" class="val">29</text>
   <text x="299.73" y="242.00" class="yr">21</text>
-  <rect x="319.15" y="217.94" width="20.91" height="12.06" rx="2" class="bar"><title>2022: 228</title></rect>
-  <text x="329.60" y="214.94" class="val">228</text>
+  <rect x="319.15" y="217.99" width="20.91" height="12.01" rx="2" class="bar"><title>2022: 228</title></rect>
+  <text x="329.60" y="214.99" class="val">228</text>
   <text x="329.60" y="242.00" class="yr">22</text>
-  <rect x="349.01" y="210.57" width="20.91" height="19.43" rx="2" class="bar"><title>2023: 592</title></rect>
-  <text x="359.47" y="207.57" class="val">592</text>
+  <rect x="349.01" y="210.64" width="20.91" height="19.36" rx="2" class="bar"><title>2023: 592</title></rect>
+  <text x="359.47" y="207.64" class="val">592</text>
   <text x="359.47" y="242.00" class="yr">23</text>
-  <rect x="378.88" y="212.16" width="20.91" height="17.84" rx="2" class="bar"><title>2024: 499</title></rect>
-  <text x="389.33" y="209.16" class="val">499</text>
+  <rect x="378.88" y="212.23" width="20.91" height="17.77" rx="2" class="bar"><title>2024: 499</title></rect>
+  <text x="389.33" y="209.23" class="val">499</text>
   <text x="389.33" y="242.00" class="yr">24</text>
-  <rect x="408.75" y="211.67" width="20.91" height="18.33" rx="2" class="bar"><title>2025: 527</title></rect>
-  <text x="419.20" y="208.67" class="val">527</text>
+  <rect x="408.75" y="211.73" width="20.91" height="18.27" rx="2" class="bar"><title>2025: 527</title></rect>
+  <text x="419.20" y="208.73" class="val">527</text>
   <text x="419.20" y="242.00" class="yr">25</text>
-  <rect x="438.61" y="160.00" width="20.91" height="70.00" rx="2" class="bar"><title>2026: 7 682</title></rect>
-  <text x="449.07" y="157.00" class="val">7 682</text>
+  <rect x="438.61" y="160.00" width="20.91" height="70.00" rx="2" class="bar"><title>2026: 7 740</title></rect>
+  <text x="449.07" y="157.00" class="val">7 740</text>
   <text x="449.07" y="242.00" class="yr">26</text>
   <text x="16" y="264" class="title">Activity</text>
   <circle cx="20" cy="282" r="3" class="dot"/><text x="30" y="286" class="txt">14 pull requests reviewed</text>
-  <circle cx="248" cy="282" r="3" class="dot"/><text x="258" y="286" class="txt">1 168 pull requests opened</text>
-  <circle cx="20" cy="304" r="3" class="dot"/><text x="30" y="308" class="txt">1 222 issues opened</text>
-  <circle cx="248" cy="304" r="3" class="dot"/><text x="258" y="308" class="txt">1 131 issues resolved</text>
+  <circle cx="248" cy="282" r="3" class="dot"/><text x="258" y="286" class="txt">1 177 pull requests opened</text>
+  <circle cx="20" cy="304" r="3" class="dot"/><text x="30" y="308" class="txt">1 231 issues opened</text>
+  <circle cx="248" cy="304" r="3" class="dot"/><text x="258" y="308" class="txt">1 136 issues resolved</text>
   <text x="16" y="338" class="title">Most used languages</text>
   <clipPath id="clip350"><rect x="16" y="350" width="448" height="8" rx="4"/></clipPath>
   <g clip-path="url(#clip350)">
-  <rect x="16.00" y="350" width="150.81" height="8" fill="#4F5D95"/>
-  <rect x="166.31" y="350" width="88.95" height="8" fill="#3572A5"/>
-  <rect x="254.76" y="350" width="57.03" height="8" fill="#e34c26"/>
-  <rect x="311.29" y="350" width="42.76" height="8" fill="#f1e05a"/>
-  <rect x="353.55" y="350" width="38.11" height="8" fill="#dea584"/>
-  <rect x="391.16" y="350" width="30.91" height="8" fill="#663399"/>
-  <rect x="421.56" y="350" width="22.28" height="8" fill="#724b3b"/>
-  <rect x="443.34" y="350" width="21.16" height="8" fill="#3178c6"/>
+  <rect x="16.00" y="350" width="150.90" height="8" fill="#4F5D95"/>
+  <rect x="166.40" y="350" width="88.72" height="8" fill="#3572A5"/>
+  <rect x="254.62" y="350" width="58.01" height="8" fill="#e34c26"/>
+  <rect x="312.13" y="350" width="42.52" height="8" fill="#f1e05a"/>
+  <rect x="354.15" y="350" width="37.90" height="8" fill="#dea584"/>
+  <rect x="391.56" y="350" width="30.74" height="8" fill="#663399"/>
+  <rect x="421.80" y="350" width="22.16" height="8" fill="#724b3b"/>
+  <rect x="443.46" y="350" width="21.04" height="8" fill="#3178c6"/>
   </g>
   <circle cx="21" cy="372" r="5" fill="#4F5D95"/>
   <text x="32" y="376" class="txt">PHP <tspan class="muted">33.6%</tspan></text>
   <circle cx="245" cy="372" r="5" fill="#3572A5"/>
   <text x="256" y="376" class="txt">Python <tspan class="muted">19.7%</tspan></text>
   <circle cx="21" cy="392" r="5" fill="#e34c26"/>
-  <text x="32" y="396" class="txt">HTML <tspan class="muted">12.6%</tspan></text>
+  <text x="32" y="396" class="txt">HTML <tspan class="muted">12.8%</tspan></text>
   <circle cx="245" cy="392" r="5" fill="#f1e05a"/>
   <text x="256" y="396" class="txt">JavaScript <tspan class="muted">9.4%</tspan></text>
   <circle cx="21" cy="412" r="5" fill="#dea584"/>
-  <text x="32" y="416" class="txt">Rust <tspan class="muted">8.4%</tspan></text>
+  <text x="32" y="416" class="txt">Rust <tspan class="muted">8.3%</tspan></text>
   <circle cx="245" cy="412" r="5" fill="#663399"/>
-  <text x="256" y="416" class="txt">CSS <tspan class="muted">6.8%</tspan></text>
+  <text x="256" y="416" class="txt">CSS <tspan class="muted">6.7%</tspan></text>
   <circle cx="21" cy="432" r="5" fill="#724b3b"/>
-  <text x="32" y="436" class="txt">Mustache <tspan class="muted">4.9%</tspan></text>
+  <text x="32" y="436" class="txt">Mustache <tspan class="muted">4.8%</tspan></text>
   <circle cx="245" cy="432" r="5" fill="#3178c6"/>
   <text x="256" y="436" class="txt">TypeScript <tspan class="muted">4.6%</tspan></text>
   <text x="16" y="470" class="title">Most used licenses</text>
@@ -129,5 +129,5 @@
   <text x="256" y="548" class="txt">Unlicense <tspan class="muted">2.8%</tspan></text>
   <circle cx="21" cy="564" r="5" fill="#6e7781"/>
   <text x="32" y="568" class="txt">Other <tspan class="muted">3.9%</tspan></text>
-  <text x="464" y="594" class="foot">Updated 2026-12-05</text>
+  <text x="464" y="594" class="foot">Updated 2026-12-06</text>
 </svg>
