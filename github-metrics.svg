@@ -25,7 +25,7 @@
   <circle cx="20" cy="100" r="3" class="dot"/><text x="30" y="104" class="txt">Followed by 13 users</text>
   <circle cx="248" cy="100" r="3" class="dot"/><text x="258" y="104" class="txt">Member of 27 organizations</text>
   <text x="16" y="134" class="title">Contributions by year</text>
-  <text x="464" y="134" class="txt" text-anchor="end">7 768 commits</text>
+  <text x="464" y="134" class="txt" text-anchor="end">7 770 commits</text>
   <rect x="20.48" y="228.50" width="20.91" height="1.50" rx="2" class="bar"><title>2012: 1</title></rect>
   <text x="30.93" y="225.50" class="val">1</text>
   <text x="30.93" y="242.00" class="yr">12</text>
@@ -65,11 +65,11 @@
   <rect x="378.88" y="212.23" width="20.91" height="17.77" rx="2" class="bar"><title>2024: 499</title></rect>
   <text x="389.33" y="209.23" class="val">499</text>
   <text x="389.33" y="242.00" class="yr">24</text>
-  <rect x="408.75" y="211.73" width="20.91" height="18.27" rx="2" class="bar"><title>2025: 527</title></rect>
-  <text x="419.20" y="208.73" class="val">527</text>
+  <rect x="408.75" y="211.74" width="20.91" height="18.26" rx="2" class="bar"><title>2025: 527</title></rect>
+  <text x="419.20" y="208.74" class="val">527</text>
   <text x="419.20" y="242.00" class="yr">25</text>
-  <rect x="438.61" y="160.00" width="20.91" height="70.00" rx="2" class="bar"><title>2026: 7 740</title></rect>
-  <text x="449.07" y="157.00" class="val">7 740</text>
+  <rect x="438.61" y="160.00" width="20.91" height="70.00" rx="2" class="bar"><title>2026: 7 742</title></rect>
+  <text x="449.07" y="157.00" class="val">7 742</text>
   <text x="449.07" y="242.00" class="yr">26</text>
   <text x="16" y="264" class="title">Activity</text>
   <circle cx="20" cy="282" r="3" class="dot"/><text x="30" y="286" class="txt">14 pull requests reviewed</text>
@@ -79,29 +79,29 @@
   <text x="16" y="338" class="title">Most used languages</text>
   <clipPath id="clip350"><rect x="16" y="350" width="448" height="8" rx="4"/></clipPath>
   <g clip-path="url(#clip350)">
-  <rect x="16.00" y="350" width="150.90" height="8" fill="#4F5D95"/>
-  <rect x="166.40" y="350" width="88.72" height="8" fill="#3572A5"/>
-  <rect x="254.62" y="350" width="58.01" height="8" fill="#e34c26"/>
-  <rect x="312.13" y="350" width="42.52" height="8" fill="#f1e05a"/>
-  <rect x="354.15" y="350" width="37.90" height="8" fill="#dea584"/>
-  <rect x="391.56" y="350" width="30.74" height="8" fill="#663399"/>
-  <rect x="421.80" y="350" width="22.16" height="8" fill="#724b3b"/>
-  <rect x="443.46" y="350" width="21.04" height="8" fill="#3178c6"/>
+  <rect x="16.00" y="350" width="151.79" height="8" fill="#4F5D95"/>
+  <rect x="167.29" y="350" width="87.89" height="8" fill="#3572A5"/>
+  <rect x="254.68" y="350" width="57.05" height="8" fill="#e34c26"/>
+  <rect x="311.23" y="350" width="42.77" height="8" fill="#f1e05a"/>
+  <rect x="353.50" y="350" width="38.13" height="8" fill="#dea584"/>
+  <rect x="391.13" y="350" width="30.92" height="8" fill="#663399"/>
+  <rect x="421.55" y="350" width="22.29" height="8" fill="#724b3b"/>
+  <rect x="443.34" y="350" width="21.16" height="8" fill="#3178c6"/>
   </g>
   <circle cx="21" cy="372" r="5" fill="#4F5D95"/>
-  <text x="32" y="376" class="txt">PHP <tspan class="muted">33.6%</tspan></text>
+  <text x="32" y="376" class="txt">PHP <tspan class="muted">33.8%</tspan></text>
   <circle cx="245" cy="372" r="5" fill="#3572A5"/>
-  <text x="256" y="376" class="txt">Python <tspan class="muted">19.7%</tspan></text>
+  <text x="256" y="376" class="txt">Python <tspan class="muted">19.5%</tspan></text>
   <circle cx="21" cy="392" r="5" fill="#e34c26"/>
-  <text x="32" y="396" class="txt">HTML <tspan class="muted">12.8%</tspan></text>
+  <text x="32" y="396" class="txt">HTML <tspan class="muted">12.6%</tspan></text>
   <circle cx="245" cy="392" r="5" fill="#f1e05a"/>
   <text x="256" y="396" class="txt">JavaScript <tspan class="muted">9.4%</tspan></text>
   <circle cx="21" cy="412" r="5" fill="#dea584"/>
-  <text x="32" y="416" class="txt">Rust <tspan class="muted">8.3%</tspan></text>
+  <text x="32" y="416" class="txt">Rust <tspan class="muted">8.4%</tspan></text>
   <circle cx="245" cy="412" r="5" fill="#663399"/>
-  <text x="256" y="416" class="txt">CSS <tspan class="muted">6.7%</tspan></text>
+  <text x="256" y="416" class="txt">CSS <tspan class="muted">6.8%</tspan></text>
   <circle cx="21" cy="432" r="5" fill="#724b3b"/>
-  <text x="32" y="436" class="txt">Mustache <tspan class="muted">4.8%</tspan></text>
+  <text x="32" y="436" class="txt">Mustache <tspan class="muted">4.9%</tspan></text>
   <circle cx="245" cy="432" r="5" fill="#3178c6"/>
   <text x="256" y="436" class="txt">TypeScript <tspan class="muted">4.6%</tspan></text>
   <text x="16" y="470" class="title">Most used licenses</text>
@@ -129,5 +129,5 @@
   <text x="256" y="548" class="txt">Unlicense <tspan class="muted">2.8%</tspan></text>
   <circle cx="21" cy="564" r="5" fill="#6e7781"/>
   <text x="32" y="568" class="txt">Other <tspan class="muted">3.9%</tspan></text>
-  <text x="464" y="594" class="foot">Updated 2026-12-07</text>
+  <text x="464" y="594" class="foot">Updated 2026-12-08</text>
 </svg>
