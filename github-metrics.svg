@@ -79,17 +79,17 @@
   <text x="16" y="338" class="title">Most used languages</text>
   <clipPath id="clip350"><rect x="16" y="350" width="448" height="8" rx="4"/></clipPath>
   <g clip-path="url(#clip350)">
-  <rect x="16.00" y="350" width="151.24" height="8" fill="#4F5D95"/>
-  <rect x="166.74" y="350" width="88.89" height="8" fill="#3572A5"/>
-  <rect x="255.13" y="350" width="56.99" height="8" fill="#e34c26"/>
-  <rect x="311.61" y="350" width="42.55" height="8" fill="#f1e05a"/>
-  <rect x="353.67" y="350" width="38.47" height="8" fill="#dea584"/>
-  <rect x="391.64" y="350" width="30.70" height="8" fill="#663399"/>
-  <rect x="421.84" y="350" width="22.14" height="8" fill="#724b3b"/>
-  <rect x="443.48" y="350" width="21.02" height="8" fill="#3178c6"/>
+  <rect x="16.00" y="350" width="151.84" height="8" fill="#4F5D95"/>
+  <rect x="167.34" y="350" width="88.71" height="8" fill="#3572A5"/>
+  <rect x="255.54" y="350" width="56.87" height="8" fill="#e34c26"/>
+  <rect x="311.92" y="350" width="42.47" height="8" fill="#f1e05a"/>
+  <rect x="353.89" y="350" width="38.40" height="8" fill="#dea584"/>
+  <rect x="391.78" y="350" width="30.64" height="8" fill="#663399"/>
+  <rect x="421.93" y="350" width="22.09" height="8" fill="#724b3b"/>
+  <rect x="443.52" y="350" width="20.98" height="8" fill="#3178c6"/>
   </g>
   <circle cx="21" cy="372" r="5" fill="#4F5D95"/>
-  <text x="32" y="376" class="txt">PHP <tspan class="muted">33.6%</tspan></text>
+  <text x="32" y="376" class="txt">PHP <tspan class="muted">33.8%</tspan></text>
   <circle cx="245" cy="372" r="5" fill="#3572A5"/>
   <text x="256" y="376" class="txt">Python <tspan class="muted">19.7%</tspan></text>
   <circle cx="21" cy="392" r="5" fill="#e34c26"/>
@@ -129,5 +129,5 @@
   <text x="256" y="548" class="txt">Unlicense <tspan class="muted">2.8%</tspan></text>
   <circle cx="21" cy="564" r="5" fill="#6e7781"/>
   <text x="32" y="568" class="txt">Other <tspan class="muted">3.9%</tspan></text>
-  <text x="464" y="594" class="foot">Updated 2026-12-16</text>
+  <text x="464" y="594" class="foot">Updated 2026-12-17</text>
 </svg>
